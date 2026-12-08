@@ -18,8 +18,28 @@ Click **Open in Colab** next to a notebook and sign in with your Google account.
 - Press **Shift + Enter** to run a cell, going from top to bottom.
 - Cells marked ✏️ are for you to change. Edit them and run them again.
 - Cells with a title hide their code. Double-click one to read it: it's all plain Python.
-- Labs 1 and 2 ask for an **API key** at the start. Your teacher will give it to you during the session.
+- Labs 1 and 2 ask for an **API key** at the start. Your teacher will give it to you during the session, or use your own key (see below).
 - Something broken? **Runtime → Restart and run all**.
+
+## 🏠 Running it on your own?
+For teachers, parents and anyone 18+ running the labs outside a session. **Students under 18:** run the labs with a teacher or parent who provides the key.
+
+The lecture demos don't need a key. Labs 1 and 2 need an AI key, and you can get a free one from Google:
+1. Go to [Google AI Studio](https://aistudio.google.com/apikey), sign in and click **Create API key**. Open the key and use **Copy key** to get the full key (it starts with `AQ.` or `AIza`).
+2. In the lab, run the 🔑 **Connect to the AI** cell and paste the key when it asks. The notebook recognises a Gemini key and picks a free Gemini model for you.
+
+Good to know:
+- The free tier has limits on requests per minute and per day. If a cell is slow or says you've hit a limit, wait a minute and run it again.
+- If the 🔑 cell says the model doesn't exist, Google has renamed it: put a current model from [Google's model list](https://ai.google.dev/gemini-api/docs/models) in `GEMINI_MODEL` at the top of the cell.
+- On the free tier, Google may use what you send to improve its products, so don't send anything personal.
+- Treat the key like a password: don't paste it into chats or commit it to GitHub. To avoid pasting it every time, save it in Colab's **Secrets** (the 🔑 icon on the left) as `GOOGLE_API_KEY` and turn on notebook access.
+
+## 🧪 A note on the model
+In the session we used `gpt-4o-mini`, an older and cheaper model. We picked it on purpose: it falls for tricks more visibly, which makes the attacks in the labs easier to see, and it kept the cost low for a class of 22.
+
+If you use a different model (including the free Gemini model the notebook picks for you), expect some differences. Newer models may resist some of the poisoned documents, prompt injections and hijacking attempts, or react to them in other ways.
+
+That's an experiment in itself: try a few models and compare. Which attacks still work? To switch, change `OPENAI_MODEL` or `GEMINI_MODEL` at the top of the 🔑 **Connect to the AI** cell.
 
 ## 🛡️ Using AI like a professional
 - AI can sound confident and still be wrong. Verify facts, and open any source it cites.
