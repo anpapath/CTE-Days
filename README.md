@@ -35,7 +35,7 @@ Good to know:
 - Treat the key like a password: don't paste it into chats or commit it to GitHub. To avoid pasting it every time, save it in Colab's **Secrets** (the 🔑 icon on the left) as `GOOGLE_API_KEY` and turn on notebook access.
 
 ## 🧪 A note on the model
-In the session we used `gpt-4o-mini`, an older and cheaper model. We picked it on purpose: it falls for tricks more visibly, which makes the attacks in the labs easier to see, and it kept the cost low for a class of 22.
+In the session (November 2026) we used `gpt-4o-mini`, which at the time of the session was an older and cheaper model. We picked it on purpose: it falls for tricks more visibly, which makes the attacks in the labs easier to see, and it kept the cost low for a class of 22.
 
 If you use a different model (including the free Gemini model the notebook picks for you), expect some differences. Newer models may resist some of the poisoned documents, prompt injections and hijacking attempts, or react to them in other ways.
 
